@@ -29,21 +29,20 @@ Testy budou pracovat s hlavní databází nebo s testovací databází. Testovac
 
 
 ## Konfigurace 
-v hlavnej zložke v súbore `.env` nakonfiguruj potrebné prihlasovacie údaje pre pripojenie k db
+V hlavnej zložke v súbore `.env` nakonfiguruj potrebné prihlasovacie údaje pre pripojenie k db. 
+Ak sa súbor `.env` nestiahol s repozitára, vytvor ho manuálne s nasledujúcim obsahom:
 
 DB_HOST=localhost
-DB_USER=root
-DB_PASS=1111
+DB_USER=tvoje_username
+DB_PASS=tvoje_heslo
 DB_NAME=TASK_MANAGER_DB
 
 
 ## Spustenie
-
-
- Spusť `main.py`
+Spusť `main.py`.
 
 ## Test
-v terminále v root složce spusť príkaz `pytest` /`python -m pytest` /`py -m pytest` v závislosti na OS
+V terminále v root složce spusť príkaz `pytest` /`python -m pytest` /`py -m pytest` v závislosti na OS.
 
 
 ## Adresárová štruktúra programu
@@ -68,7 +67,6 @@ project/
     └─ └─ test_aktualizovat_ukol_negativny.py
 
      
-
 
 Štruktúra logiky programu je nasledovná:
 main.py --> ui.py --> operation.py --> db.py (main ani UI nikdy nevolajú priamo DB)
